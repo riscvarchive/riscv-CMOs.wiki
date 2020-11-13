@@ -1,10 +1,3 @@
-"Merging"
-* new riscv-CMOs-discuss/wiki/Home.md
-* and old new riscv-CMOs/wiki/Home.md
-
-by concatenating.
-
-Subsequently will separate.
 
 [[issues wrt repo and wiki split]]
 
@@ -48,9 +41,17 @@ WIP 11/12/2020-11-13:
 * disentangling, separating the repos. Mainly, deleting stuff.
 * submodule structure
 
+# Home.md - this file's status, old and new -discuss wikis
 
-#  ======================================
+"Merging"
+* new riscv-CMOs-discuss/wiki/Home.md
+* and old new riscv-CMOs/wiki/Home.md
 
+by concatenating.
+
+Subsequently will separate.
+# original Home.md for new riscv-CMOs-discuss/wiki
+ 
 The new GitHub repo riscv-CMOs-discuss and its wiki
 
 were created so that we can split the old GitHub repo riscv-CMOs and wiki
