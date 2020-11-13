@@ -8,14 +8,48 @@ Subsequently will separate.
 
 [[issues wrt repo and wiki split]]
 
-# new riscv-CMOs-discuss/wiki/Home.md
+# riscv-CMOs/wiki/Home.md
 
-Welcome to the riscv-CMOs-discuss wiki!
+Welcome to riscv-CMOs/wiki ... This may not be the wiki you are looking for. Not if you wat to discuss and post wiki-style.  This repo and wiki are 
 
-<blockquote>
-Looks like I made a stupid error, and merged new into old rather than vice versa. 
-Fix tomorrow.
-</blockquote>
+The CMOs TG has more than one GitHub repo, each with their associated wiki.
+
+* riscv-CMOs
+    * [repo](https://github.com/riscv/riscv-CMOs), [wiki](https://github.com/riscv/riscv-CMOs/wiki)
+    * for administrivia, meeting minutes, draft proposals, etc.
+        * should only be changed by limited group - TG chair co-chair, helpers...
+        * world readable, as is most RISC-V stuff, GitHub and elsewhere
+    * https://github.com/riscv/riscv-CMOs ...
+
+* riscv-CMOs-discuss
+    * [repo](https://github.com/riscv/riscv-CMOs-discuss), [wiki](https://github.com/riscv/riscv-CMOs-discuss/wiki)
+    * for discussion, e,g, in wiki
+         * should be changeable by all CMOs TG members (who have a GitHub account, contact chairs for permissions...)
+         * world readable, as is most RISC-V stuff, GitHub and elsewhere
+    * possibly other stuff ... 
+         * e.g. post slides/docs you want to discuss present here, wherther in wiki or repo - nicer than email fly-by
+         *  ... although if we want to reddice chances of accidetally disapearing, may move to [riscv-CMOs](https://github.com/riscv/riscv-CMOs)
+    * https://github.com/riscv/riscv-CMOs-discuss ...
+
+Why separate repos?  Permissions - GitHub seems to only have per-repo access control, not separate wiki/repo, and not per file or folder in repo.
+* It will be embarrassing if this is incorrect, if GitHub has fine grain access control. Please tell me if it does!!!
+
+Originally, we only had a single repo [riscv-CMOs](https://github.com/riscv/riscv-CMOs), mixing both.
+We knew from the start that we wanted different permissions. 
+RISC-V overall wasted much time wasted thrashing - should we move to Google Drive/Docs? Confluence? GitLab? Stay with Groups.io?
+
+Circa 2020-11-09 RISC-V settled on GitHub for TG meeting minutes.
+
+11/12/2020-11-12: 
+* CMOs TG got separate GitHub repos for access control
+* 12th and 13th: original [riscv-CMOs](https://github.com/riscv/riscv-CMOs) duplicated, with history, to [riscv-CMOs-discuss](https://github.com/riscv/riscv-CMOs-discuss) => both start out almost exactly the same at tis time.
+
+WIP 11/12/2020-11-13: 
+* disentangling, separating the repos. Mainly, deleting stuff.
+* submodule structure
+
+
+#  ======================================
 
 The new GitHub repo riscv-CMOs-discuss and its wiki
 
