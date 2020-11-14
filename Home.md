@@ -1,3 +1,4 @@
+# WIP: repo/wiki splitting into top and -discuss
 
 [[issues wrt repo and wiki split]]
 
@@ -98,12 +99,6 @@ As a result of the thrashing, this TG minutes are  in several different places
 TBD/WIP: Gather/collect  and link/copy old minutes here, so that they can be found.   This may be a low priority task, as long as future minutes are placed here
 
 
-## Migrate to Confluence wiki
-
-This GitHub wiki will hopefully soon be obsolete, migrated to RISC V's new official Confluence wiki, https://wiki.riscv.org.
-See [CMO TG page on wiki.riscv.org](https://wiki.riscv.org/display/TECH/CMO+%28Cache+Management+Operations%29+TG)
-
-NOTE: as of October 21, 2020, work not yet begun. Looking for tools to automate migration.
 
 ## [[How to search this wiki, repo, issues, etc.]]
 
@@ -160,13 +155,6 @@ Calendar:
   * or possibly in a file in https://lists.riscv.org/g/tech-smo/files, linked to friom the calendar item
   * but will NOT be sebt in email.
 
-Wikis: there are two (2) wikis available to the CMOs TG:
-1. GitHub wiki https://github.com/riscv/riscv-CMOs/wiki - the "main" wiki as of Sept 2020
-   * contains a draft CMO proposal
-   * clone as a submodule of the GitHub (code) repo https://github.com/riscv/riscv-CMOs
-2. https://lists.riscv.org/g/tech-cmo/wiki
-   * not used as of Sept 22, 2020
-   * big advantage over the GitHub wiki: allows copy-paste of bitmap images, e.g. diagrams - easier than up0loading image files
 
 Issue Tracking: on the GitHub wiki https://github.com/riscv/riscv-CMOs/issues
 
@@ -176,9 +164,74 @@ See [[TOC - Table of Contents]]
   * almost certainly out of date
   * TBD: [[automate generation and update of wiki TOC]] as wiki evolves
 
+## Where else is CMOs TG stuff?
+
+### Wikis: there are too many wikis... 
+
+Original GitHub wiki https://github.com/riscv/riscv-CMOs/wiki
+   * the "main" wiki as of Sept 2020
+       * 2020-11-13: WIP: splitting off discussion into the new [-discuss wiki](ttps://github.com/riscv/riscv-CMOs-discuss/wiki
+   * contains a draft CMO proposal
+   * clone as a submodule of the GitHub (code) repo https://github.com/riscv/riscv-CMOs
+
+New [-discuss wiki ](https://github.com/riscv/riscv-CMOs-discuss/wiki) 
+   * 2020-11-13: WIP: splitting off from the older [top repo wiki](ttps://github.com/riscv/riscv-CMOs/wiki) as of November 2020
+   * CMO TG members can Post discussions to this wiki...
+   * 2020-11-13:  beware: contains stale information like stale draft CMO proposal
+
+Groups.io wiki: https://lists.riscv.org/g/tech-cmo/wiki
+   * not used as of Sept 22, 2020
+   * big advantage over the GitHub wiki: allows copy-paste of bitmap images, e.g. diagrams - easier than up0loading image files
+
+Confluence -  yet another RISC-V wiki - https://wiki.riscv.org.
+   * for a while it looks like we were going to have to move things like CMO TG  minutes and other pages to this wiki
+   * as of 2020-11-13  will not see much use, perhaps just pointers to the GitHub wiki
+   * pro/con:  like the Groups.io wiki, can copy.paste bitmaps,  and all the other good stuff that the GitHub wiki cannot do 
+   * See [CMO TG page on wiki.riscv.org](https://wiki.riscv.org/display/TECH/CMO+%28Cache+Management+Operations%29+TG)
+
+Other wiki-like stuff:
+
+* Google Drive
+   * RISC-V has an official Google Drive. TBD: link
+   * [[Google Drive is not a wiki]]  although some people mistake it for one
+   * TBD:  link/collect old CMO stuff  from the Google Drive
+
+
+## Filesystems:  again, there are/were to many...
+
+GitHub -  main file storage for CMOs TG
+* https://github.com/riscv/riscv-CMOs
+* https://github.com/riscv/riscv-CMOs-discuss
+
+Note:  files may also have been uploaded to the corresponding GitHub wikis...
+
+Groups.io file storage : https://lists.riscv.org/g/tech-cmo/files
+   * not used by the CMOs TG 
+   * although historically used by other TGs, like security
+
+Google Drive
+   * RISC-V has an official Google Drive. TBD: link
+   * 2020-11-13:  not being used for most CMO.TG discussion and work
+   *  however, RISC-V CTO and program management require TG status to be updated in various places on this drive
+       * TBD: link   
+
+Again, note that files may have been or may yet be uploaded to any of the several too many wikis 
+   * Approved
+      *  [top wiki riscv-CMOs/wiki](https://github.com/riscv/riscv-CMOs.wiki)
+      *  [discussion  wiki riscv-CMOs-discuss/wiki](https://github.com/riscv/riscv-CMOs-discuss.wiki)
+   * Please avoid
+      * Ri5 Confluence: [CMO TG page on wiki.riscv.org](https://wiki.riscv.org/display/TECH/CMO+%28Cache+Management+Operations%29+TG)
+      * [old Groups.io wiki](https://lists.riscv.org/g/tech-cmo/wiki)
+    * Mentioned only  increase you really do need to go hunting for something maybe put in the wrong place
+
+
 ## Wiki Administrivia
 * [[hack-relative-URLs-in-github-project-wiki-repo]]
 * [[Sharing Drawings and Diagrams]]
 
 
 # [[Non-CMO stuff to be deleted]]
+
+# WIP: repo/wiki splitting into top and -discuss
+
+[[issues wrt repo and wiki split]]
