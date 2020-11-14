@@ -82,9 +82,20 @@ This is the wiki for the RISC-V CMOs (Cache Management Operations) Technical Gro
 
 ## CMO TG meeting minutes
 
+RISC-V thrashed a lot wrt where stuff like TG minutes should be placed.  Email... Groups.io files... Groups.io wiki... Github wiki... Github repo...Google drive... Confluence wiki...
+
+As of 2020-11-08, there is a policy -  put the minutes in the GitHub code repo, not in the GitHub wiki, and not anywhere else.
+
+As a result of the thrashing, this TG minutes are  in several different places
+
 * older minutes on email - will be moved here
 
-[[Meeting 11-09-2020]]
+* wiki: [[Meeting 11-09-2020]]
+
+*  and now the official 
+     * https://github.com/riscv/riscv-CMOs/tree/master/agendas-and-minutes
+
+TBD/WIP: Gather/collect  and link/copy old minutes here, so that they can be found.   This may be a low priority task, as long as future minutes are placed here
 
 
 ## Migrate to Confluence wiki
